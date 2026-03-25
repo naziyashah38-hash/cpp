@@ -1,8 +1,4 @@
-let todoList = [
-   {item :'Buy Groceries', dueDate: '30/09/2024'},
-    {item: 'Go to Gym', dueDate: '14/10/2024'},
-     {item: 'Learn JavaScript', dueDate: '15/10/2024'}
-   ];
+let todoList = [];
 displayitems();
 
 function addToDo(){
